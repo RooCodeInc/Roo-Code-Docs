@@ -127,4 +127,52 @@ If you prefer to commit the configuration to your repository, create a file call
 * Configure **Always allow** for the tools you use most to streamline your workflow.
 * Want to expose your own APIs? Check out the [MCP server creation guide](/features/mcp/using-mcp-in-roo#enabling-or-disabling-mcp-server-creation).
 
+## Memoreal (Persistent Memory & Code Intelligence)
+
+[`Memoreal`](https://github.com/kolivritech/memoreal-mcp) provides deterministic long-term memory, `Supersedes` belief revision, and 32 polyglot code-intelligence tools across sessions so Roo Code retains architectural decisions, bug root causes, and symbol dependency graphs even after context compaction.
+
+### Why use Memoreal with Roo Code
+
+* **Zero local build step** – installs via `npx -y @kolivri/memoreal-mcp` (MIT licensed, zero npm dependencies).
+* **Deterministic cross-session recall** – `12.9 ms` recall with zero extra LLM token fees on writes or recalls.
+* **32-ecosystem project namespacing** – automatically isolates memories per repository (`package.json`, `Cargo.toml`, `pyproject.toml`, `go.mod`, etc.) across macOS, Linux/WSL, and Windows.
+* **16 AST & graph code-intelligence tools** – includes `search_code`, `explain_code`, `find_references`, `impact`, and `diff_risk` across 15+ programming languages.
+
+### Installing Memoreal in Roo Code
+
+Add `memoreal` to your global `mcp_settings.json` or project-level `.roo/mcp.json` (get a free API key with 1,000 calls at [memoreal.kolivri.com](https://memoreal.kolivri.com/register), or omit `MEMOREAL_API_KEY` initially and run the `connect_account` tool inside chat):
+
+```json
+{
+  "mcpServers": {
+    "memoreal": {
+      "command": "npx",
+      "args": ["-y", "@kolivri/memoreal-mcp"],
+      "env": {
+        "MEMOREAL_API_KEY": "YOUR_MEMOREAL_API_KEY"
+      }
+    }
+  }
+}
+```
+
+**Windows (`cmd.exe`) variant**
+
+```json
+{
+  "mcpServers": {
+    "memoreal": {
+      "type": "stdio",
+      "command": "cmd",
+      "args": ["/c", "npx", "-y", "@kolivri/memoreal-mcp"],
+      "env": {
+        "MEMOREAL_API_KEY": "YOUR_MEMOREAL_API_KEY"
+      }
+    }
+  }
+}
+```
+
+---
+
 Looking for other servers? Watch this page – we'll add more recommendations soon! 
