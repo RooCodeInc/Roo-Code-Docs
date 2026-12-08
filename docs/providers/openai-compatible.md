@@ -105,6 +105,17 @@ For a deeper overview of how tools work in Roo Code in general, see the [Tool Us
 
 ---
 
+## Example: Rapid Router
+
+[Rapid Router](https://rapidrouter.ai) exposes 900+ models (Claude, GPT, Gemini, DeepSeek, Qwen, Sarvam) behind one OpenAI-compatible endpoint with native tool calling support:
+
+*   **API Provider:** `OpenAI Compatible`
+*   **Base URL:** `https://rapidrouter.ai/api/v1`
+*   **API Key:** Your Rapid Router key (`sk-rr-v1-...`) from [rapidrouter.ai](https://rapidrouter.ai)
+*   **Model:** Any tool-capable `vendor/model` ID from the catalog (for example `anthropic/claude-opus-5-5`, `openai/gpt-5.5`, or `google/gemini-4-carbon`)
+
+---
+
 ## Troubleshooting
 
 *   **"Invalid API Key":** Double-check that you've entered the API key correctly.
