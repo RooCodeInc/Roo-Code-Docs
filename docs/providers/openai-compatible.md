@@ -48,6 +48,19 @@ You'll find these settings in the Roo Code settings panel (click the <Codicon na
 
 ---
 
+### Example: Vuto 2
+
+You can connect to [Vuto 2](https://vuto.ai/developers) (`vuto-2`, 524,288 context window, native tool calling, and image input) using the **OpenAI Compatible** provider:
+
+*   **API Provider:** `OpenAI Compatible`
+*   **Base URL:** `https://vuto.ai/v2`
+*   **API Key:** Create a key in the [Vuto Console](https://vuto.ai/console/keys)
+*   **Model:** `vuto-2`
+*   **Context Window:** `524288`
+*   **Max Output Tokens:** `16384`
+*   **Image Support:** Enabled
+*   **Input Price / Output Price:** `$1.00` / `$4.00` per million tokens
+
 ## Native Tool Calling
 
 Roo Code uses **native tool calling** exclusively. This is the only supported tool protocol -- there is no XML-based fallback.
