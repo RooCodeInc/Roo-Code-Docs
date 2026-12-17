@@ -105,6 +105,19 @@ For a deeper overview of how tools work in Roo Code in general, see the [Tool Us
 
 ---
 
+## Example: nRouter
+
+[nRouter](https://nrouter.ai) is a managed LLM gateway with an OpenAI-compatible API. One key reaches models from OpenAI, Anthropic, Google, AWS Bedrock, Azure and open-weight providers, with per-key budgets and per-request cost tracking.
+
+*   **API Provider:** OpenAI Compatible
+*   **Base URL:** `https://api.nrouter.ai/v1`
+*   **API Key:** your nRouter key (starts with `sk-nrouter-`), created in the nRouter dashboard under API Keys.
+*   **Model:** a model ID from the [nRouter model catalog](https://nrouter.ai/models) that supports tool calling, for example `claude-sonnet-5-5`. The full list is available from `GET https://api.nrouter.ai/v1/models`.
+
+Each response carries `x-nr-model` and `x-nr-request-cost` headers, so you can see which model served a request and what it cost.
+
+---
+
 ## Troubleshooting
 
 *   **"Invalid API Key":** Double-check that you've entered the API key correctly.
