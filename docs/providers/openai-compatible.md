@@ -105,6 +105,17 @@ For a deeper overview of how tools work in Roo Code in general, see the [Tool Us
 
 ---
 
+## Example: BullModel
+
+[BullModel](https://www.bullmodel.com/) is a unified LLM API gateway offering an OpenAI-compatible (`/v1`) and Anthropic-compatible endpoint across 246+ models including Claude, GPT, DeepSeek, Gemini, and Qwen with real-time per-token pricing.
+
+*   **API Provider:** OpenAI Compatible
+*   **Base URL:** `https://api.bullmodel.com/v1`
+*   **API Key:** generated in [BullModel Console](https://www.bullmodel.com/console/keys) (supports GitHub, Google, and email sign-in)
+*   **Model:** any model ID from the [BullModel Model Directory](https://www.bullmodel.com/models/directory/) or `GET https://api.bullmodel.com/v1/models` (for example `claude-sonnet-4-6`, `deepseek-v3.2`, or `gpt-5.2-codex`)
+
+---
+
 ## Troubleshooting
 
 *   **"Invalid API Key":** Double-check that you've entered the API key correctly.
