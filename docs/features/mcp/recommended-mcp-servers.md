@@ -121,6 +121,50 @@ If you prefer to commit the configuration to your repository, create a file call
 
 ---
 
+## BullModel MCP
+
+[BullModel MCP](https://github.com/BullModel/bullmodel-mcp) (`bullmodel-mcp`) is an official, zero-API-key, read-only MCP server for checking real-time LLM pricing across 246+ models, comparing measured throughput (`tok/s`), simulating `$1` token budgets, and generating coding-agent configuration snippets directly inside Roo Code.
+
+### Why we recommend BullModel MCP
+
+*   **Zero credentials or telemetry:** Runs locally over `stdio` (`readOnlyHint: true`) with zero third-party runtime dependencies and offline snapshot fallback.
+*   **Live pricing & speed lookup:** Compare per-1M input/output/cache-read costs and measured `tok/s` before switching models in long coding loops.
+*   **Node (`npx`) & Python (`uvx`) builds:** Available on npm (`bullmodel-mcp`) and GitHub Python (`bullmodel-mcp-py`).
+
+### Installing BullModel MCP in Roo Code
+
+Add the following to your Roo Code global MCP settings (`mcp_settings.json`) or project `.roo/mcp.json`:
+
+```json
+{
+  "mcpServers": {
+    "bullmodel": {
+      "command": "npx",
+      "args": ["-y", "bullmodel-mcp"]
+    }
+  }
+}
+```
+
+Or using `uvx` (Python):
+
+```json
+{
+  "mcpServers": {
+    "bullmodel": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/BullModel/bullmodel-mcp-py",
+        "bullmodel-mcp"
+      ]
+    }
+  }
+}
+```
+
+---
+
 ## Next steps
 
 * Browse the list of tools shipped with Context7 in the server pane.
