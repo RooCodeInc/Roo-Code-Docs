@@ -121,6 +121,50 @@ If you prefer to commit the configuration to your repository, create a file call
 
 ---
 
+---
+
+## ClickHouse Loom
+
+[ClickHouse Loom](https://github.com/ClickHouse/loom) is an open-source (Apache-2.0), self-hosted context plane for coding agents. It keeps persistent memory, a code index, document search, decision records, and run history on one server, links lessons directly to indexed code symbols, and flags stale memories automatically when that code changes.
+
+### Why we recommend ClickHouse Loom
+
+* **Code-linked memory**: Memories that reference functions or files track refactors and get flagged automatically when the underlying code changes.
+* **Shared across clients**: Connect Roo Code, Claude Code, Codex, and Cursor to the same server and namespace so decisions carry across tools and teammates.
+* **Flexible deployment**: Run locally with no Docker via Loom Lite (embedded chDB and embedded Keeper), or self-host for a team with Docker or Kubernetes.
+* **Open source**: Released under the Apache-2.0 license with full documentation at [loom.clickhouse.com](https://loom.clickhouse.com/docs).
+
+### Installing ClickHouse Loom in Roo Code
+
+Start a local Loom server (default endpoint `http://localhost:7777/mcp` in single-user mode, no auth token required), then add it to your global MCP settings or `.roo/mcp.json`:
+
+```json
+{
+  "mcpServers": {
+    "loom": {
+      "type": "streamable-http",
+      "url": "http://localhost:7777/mcp"
+    }
+  }
+}
+```
+
+For a shared team server with authentication enabled, add an `Authorization` header:
+
+```json
+{
+  "mcpServers": {
+    "loom": {
+      "type": "streamable-http",
+      "url": "https://loom.example.com/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_LOOM_API_KEY"
+      }
+    }
+  }
+}
+```
+
 ## Next steps
 
 * Browse the list of tools shipped with Context7 in the server pane.
