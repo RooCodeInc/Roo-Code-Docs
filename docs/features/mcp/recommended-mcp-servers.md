@@ -121,6 +121,39 @@ If you prefer to commit the configuration to your repository, create a file call
 
 ---
 
+## Kling AI
+
+[Kling AI](https://kling.ai/app/mcp/guide) is the official hosted Remote MCP service from KLING AI / Kuaishou for AI video, image, and creative Element workflows inside Roo Code—including **Kling 4.5 Preview**, Image 4.0, Omni-Reference, and Motion Control.
+
+### Why we recommend Kling AI
+
+* **Hosted Streamable HTTP + OAuth 2.1**: Connects with zero local installation or manual API key copying via PKCE + Dynamic Client Registration.
+* **Dual-region coverage**: Official endpoints for both **Global** (`https://kling.ai/mcp/plugin`) and **China Mainland (`国内站`)** (`https://klingai.com/mcp/plugin`).
+* **End-to-end creative tools**: Supports **Kling 4.5 Preview** (`kling-video-v4_5_preview` + `draft_to_final_video`), `text_to_video`, `image_to_video`, `omni_ref_video`, `motion_control`, Image 4.0, and reusable Elements.
+
+### Installing Kling AI in Roo Code
+
+Add `kling-ai` (Global) and/or `kling-ai-cn` (China Mainland) to your global MCP settings or project-level `.roo/mcp.json`:
+
+```json
+{
+  "mcpServers": {
+    "kling-ai": {
+      "type": "streamable-http",
+      "url": "https://kling.ai/mcp/plugin"
+    },
+    "kling-ai-cn": {
+      "type": "streamable-http",
+      "url": "https://klingai.com/mcp/plugin"
+    }
+  }
+}
+```
+
+Official setup guides: [Global](https://kling.ai/app/mcp/guide) · [China Mainland (`国内站`)](https://klingai.com/app/mcp/guide).
+
+---
+
 ## Next steps
 
 * Browse the list of tools shipped with Context7 in the server pane.
