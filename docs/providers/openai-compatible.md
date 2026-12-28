@@ -105,6 +105,23 @@ For a deeper overview of how tools work in Roo Code in general, see the [Tool Us
 
 ---
 
+## Example: Kie AI
+
+[Kie AI](https://kie.ai/) exposes frontier coding and reasoning models over their native wire protocols using a single `Authorization: Bearer` API key generated at [kie.ai/api-key](https://kie.ai/api-key):
+
+*   **OpenAI and xAI Responses models (`gpt-*`, `grok-*`):**
+    *   **API Provider:** OpenAI Compatible
+    *   **Base URL:** `https://api.kie.ai/openai/v1` (for OpenAI models) or `https://api.kie.ai/xai/v1` (for xAI Grok models)
+    *   **API Key:** your `KIE_API_KEY`
+    *   **Use Responses API:** Enabled (Kie AI serves OpenAI and xAI models on native `/responses` endpoints; query `GET https://api.kie.ai/openai/v1/models` or `GET https://api.kie.ai/xai/v1/models` with `Authorization: Bearer $KIE_API_KEY` for active model IDs)
+*   **Anthropic Messages models (`claude-*`):**
+    *   **API Provider:** Anthropic
+    *   **Use custom base URL:** `https://api.kie.ai/anthropic`
+    *   **Authentication:** Kie AI requires `Authorization: Bearer <KIE_API_KEY>` on `/anthropic/v1/messages` (query `GET https://api.kie.ai/anthropic/v1/models` for active Claude model IDs such as `claude-sonnet-4-6`, `claude-opus-4-7`, and `claude-haiku-4-5`)
+*   **Documentation:** [Kie AI Roo Code Setup Guide](https://kie.ai/roo-code) and [API Reference](https://docs.kie.ai/)
+
+---
+
 ## Troubleshooting
 
 *   **"Invalid API Key":** Double-check that you've entered the API key correctly.
