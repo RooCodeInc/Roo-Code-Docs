@@ -105,6 +105,21 @@ For a deeper overview of how tools work in Roo Code in general, see the [Tool Us
 
 ---
 
+## Provider Configuration Examples
+
+### APIMODELS
+
+[APIMODELS](https://apimodels.app) offers an OpenAI-compatible endpoint supporting streaming native tool calling across frontier coding and reasoning models with transparent pay-as-you-go billing.
+
+*   **API Provider:** Select "OpenAI Compatible".
+*   **Base URL:** `https://api.apimodels.app/v1`
+*   **API Key:** Create an API key in the [APIMODELS Console](https://apimodels.app/console/api-keys).
+*   **Model ID:** Enter a tool-capable coding model such as `gpt-6-sol`, `gpt-6-luna`, or `claude-sonnet-5-5` (see the [APIMODELS documentation](https://apimodels.app/docs) for supported models and context windows).
+
+If you also want multimodal generation tools (image, vector SVG, video, audio, and 3D) in your workspace, you can connect the hosted Streamable HTTP MCP server at `https://api.apimodels.app/mcp` (see [Using MCP in Roo](/features/mcp/using-mcp-in-roo)).
+
+---
+
 ## Troubleshooting
 
 *   **"Invalid API Key":** Double-check that you've entered the API key correctly.
